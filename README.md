@@ -8,7 +8,7 @@
   <img src="https://img.shields.io/badge/SFTP-Transfer-2E8B57.svg" alt="SFTP"/>
   <img src="https://img.shields.io/badge/SQLite-Storage-003B57.svg" alt="SQLite"/>
   <img src="https://img.shields.io/badge/License-MIT-green.svg" alt="MIT License"/>
-  <a href="https://github.com/bubua12/ssh-mcp-server/releases"><img src="https://img.shields.io/github/v/release/bubua12/ssh-mcp-server?color=brightgreen&label=Release" alt="Latest Release"/></a>
+  <img src="https://img.shields.io/github/downloads/bubua12/ssh-mcp-server/total.svg" alt="Releases">
 </p>
 
 通过 SSH 连接远程 Linux 服务器的 MCP Server，为 AI Agent（Claude Code / Claude Desktop / Cursor / Cherry Studio / 自建 Agent 平台）赋予全方位的远程运维与诊断能力。
